@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-single
+dist-ssr
+*.local
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+.vite
+
+# Obsidian local editor state
+.obsidian/
